@@ -1,0 +1,6 @@
+<!doctype html><meta charset=utf-8><title>ABC</title><body>Loading<script>
+(async()=>{const j=await(await fetch("pointer.json?t="+Date.now(),{cache:"no-store"})).json();
+for(const id of [j.current,j.previous]){if(!/^[ABC]$/.test(id))continue;
+try{const d="../versions/"+id+"/";const m=await(await fetch(d+"version.json")).json();
+if(m.version===id&&(await fetch(d+"site/")).ok){location.replace(d+"site/");return}}catch{}}
+document.body.textContent="Pending"})()</script>
