@@ -1,1 +1,1 @@
-var UserComponent=function(e){"use strict";var r=Object.defineProperty;var t=(e,n)=>r(e,"name",{value:n,configurable:!0});function n(){return e.createElement("h1",null,"ABC-PROBE-A")}return t(n,"App"),n}(React);
+var UserComponent=function(e){"use strict";var r=Object.defineProperty;var t=(e,n)=>r(e,"name",{value:n,configurable:!0});function n(){return e.createElement("h1",null,"ABC-PROBE-B")}return t(n,"App"),n}(React);
